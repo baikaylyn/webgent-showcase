@@ -1,10 +1,12 @@
-<h1 align="center">流量监控器 · 联通版</h1>
+<h1 align="center">WebGent</h1>
+
+<p align="center"><sub>原「流量监控器 · 联通版」</sub></p>
 
 <p align="center">把联通套餐的通用流量、定向流量与用量趋势放在一块面板里看。</p>
 
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-macOS-lightgrey">
-  <img alt="version" src="https://img.shields.io/badge/version-1.1.3-blue">
+  <img alt="version" src="https://img.shields.io/badge/version-1.2.0-blue">
   <img alt="license" src="https://img.shields.io/badge/license-Proprietary-red">
 </p>
 
@@ -14,7 +16,7 @@
 
 ## 是什么
 
-流量监控器是一个本机桌面工具，面向联通套餐：把通用流量、定向流量与近期用量趋势汇总到一处，免得反复打开运营商页面查。
+WebGent（原流量监控器）是一个本机桌面工具，面向联通套餐：把通用流量、定向流量与近期用量趋势汇总到一处，免得反复打开运营商页面查。1.2.0 起支持手机号 + 短信验证码登录，openid 入口保留。
 
 ## 功能
 
@@ -25,7 +27,7 @@
 
 ## 当前版本
 
-1.1.3 安装版。源码已完成模块化拆分，并配有语法、单测、模块依赖与无凭据路径四段自检。
+1.2.0 安装版。源码已完成模块化拆分，并配有语法、单测、模块依赖与无凭据路径四段自检。
 
 ## 已知限制
 
