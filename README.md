@@ -6,7 +6,7 @@
 
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-macOS-lightgrey">
-  <img alt="version" src="https://img.shields.io/badge/version-1.2.0-blue">
+  <img alt="version" src="https://img.shields.io/badge/version-1.2.1-blue">
   <img alt="license" src="https://img.shields.io/badge/license-Proprietary-red">
 </p>
 
@@ -16,7 +16,7 @@
 
 ## 是什么
 
-WebGent（原流量监控器）是一个本机桌面工具，面向联通套餐：把通用流量、定向流量与近期用量趋势汇总到一处，免得反复打开运营商页面查。1.2.0 起支持手机号 + 短信验证码登录，openid 入口保留。
+WebGent（原流量监控器）是一个本机桌面工具，面向联通套餐：把通用流量、定向流量与近期用量趋势汇总到一处，免得反复打开运营商页面查。1.2.1 起可在设置页直接点「获取验证码」收短信，不必打开官方 App；openid 入口保留。
 
 ## 功能
 
