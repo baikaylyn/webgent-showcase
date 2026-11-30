@@ -6,7 +6,7 @@
 
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-macOS-lightgrey">
-  <img alt="version" src="https://img.shields.io/badge/version-1.2.9-blue">
+  <img alt="version" src="https://img.shields.io/badge/version-1.2.10-blue">
   <img alt="license" src="https://img.shields.io/badge/license-Proprietary-red">
 </p>
 
@@ -21,14 +21,14 @@ WebGent（原流量监控器）是一个本机桌面工具，面向联通套餐�
 ## 功能
 
 - 套餐流量与剩余额度一眼可见
-- 菜单栏流线状态图标，虚线随相位低速流动
+- 菜单栏三横条状态图标，蓝 / 青 / 紫分别对应通用、其他、定向流量，彩色段表现用量与流光
 - 定向流量按目标域名白名单判定，区分通用与定向消耗
 - 用量趋势按时间展示，便于发现异常消耗
 - 本地运行，不上传账号数据
 
 ## 当前版本
 
-1.2.9 安装版。源码已完成模块化拆分，并配有语法、单测、模块依赖与无凭据路径四段自检（39 项单测）。
+1.2.10 安装版。源码已完成模块化拆分，并配有语法、单测、模块依赖与无凭据路径四段自检（39 项单测）。
 
 ## 已知限制
 
